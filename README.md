@@ -9,6 +9,22 @@ notebooks expose the same workflow interactively.
 No videos, participant records, model checkpoints, or preprocessed datasets are
 included. The user supplies those private assets locally.
 
+## Citation
+
+If you use this work, please cite:
+
+```bibtex
+@ARTICLE{11618518,
+  author={Traivinidsreesuk, Chetsadaporn and Yodrabum, Nutcha and Winaikosol, Kengkart and Chaikangwan, Irin and Prompattanapakdee, Jiraya and Apichonbancha, Sirin and Phongwuttisak, Nuttiruj and Titijaroonroj, Taravichet},
+  journal={IEEE Access},
+  title={SkinHRNet: A Deep Learning Framework for Non-Contact Heart Rate Estimation and Arterial--Venous Sufficiency Status Classification From Short Skin Videos},
+  year={2026},
+  volume={14},
+  pages={113085-113127},
+  doi={10.1109/ACCESS.2026.3715745}
+}
+```
+
 ## Files
 
 | File | Purpose |
