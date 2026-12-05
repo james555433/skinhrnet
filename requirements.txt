@@ -1,0 +1,9 @@
+numpy==1.26.4
+pandas==2.2.2
+opencv-python-headless==4.10.0.84
+scipy==1.13.1
+neurokit2==0.2.10
+tqdm==4.66.4
+tensorboard==2.17.0
+ipykernel==6.29.4
+jupyterlab==4.2.5
